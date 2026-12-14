@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Fun Kids</string>
+    <string name="home_subtitle">Play, Learn &amp; Win Stars!</string>
+    <string name="home_choose_game">Pick a Fun Game</string>
+    <string name="mode_color_title">Match the Color</string>
+    <string name="mode_color_desc">Find the matching rainbow color!</string>
+    <string name="mode_animal_title">Guess the Animal</string>
+    <string name="mode_animal_desc">Listen &amp; tap the right animal!</string>
+    <string name="mode_fruit_title">Count the Fruits</string>
+    <string name="mode_fruit_desc">Count the yummy fruits &amp; pick the number!</string>
+    <string name="stars_label">Stars</string>
+    <string name="sound_on">Sound On</string>
+    <string name="sound_off">Muted</string>
+    <string name="tap_to_hear">Tap to Hear Clue!</string>
+    <string name="correct_message">Yay! Great Job! +1 ★</string>
+    <string name="wrong_message">Oops! Try again!</string>
+    <string name="parent_gate_title">Parent Check</string>
+    <string name="parent_gate_subtitle">Hold the button for 3 seconds to leave the game</string>
+    <string name="parent_gate_hold">HOLD TO EXIT</string>
+    <string name="parent_gate_keep_holding">Keep holding…</string>
+    <string name="parent_gate_cancel">Keep Playing</string>
+    <string name="back_locked_hint">Parent Lock</string>
+    <string name="streak_label">Streak</string>
+</resources>

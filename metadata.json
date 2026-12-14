@@ -1,0 +1,6 @@
+{
+  "name": "Fun Kids",
+  "description": "Colorful educational learning and puzzle game for kids aged 4-8 featuring color matching, animal sound quiz, and fruit counting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
